@@ -67,3 +67,15 @@ dev.jason.com.google.android.inputmethod.latin
 com.google.android.apps.carrier.carrierwifi
 com.schwab.mobile
 net.zedge.android
+com.transferwise.android
+hk.com.hsbc.hsbchkmobilebanking
+hk.com.hsbc.hsbchkrewards
+com.zhongan.ibank
+com.scb.poc.bmw
+com.google.android.apps.bard
+com.google.android.webview
+
+
+
+
+
