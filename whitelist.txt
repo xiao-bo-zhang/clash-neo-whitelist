@@ -21,6 +21,7 @@ bitpit.launcher
 com.google.android.apps.nbu.files
 com.android.chrome
 com.microsoft.xboxone.smartglass
+com.scee.psxandroid
 com.devexperts.tdmobile.platform.android.thinkorswim
 com.openai.chatgpt
 com.google.android.apps.docs
