@@ -11,7 +11,6 @@ com.google.android.syncadapters.calendar
 tech.butterfly.app
 com.google.android.partnersetup
 app.revanced.android.gms
-com.fsck.k9
 com.twitter.android
 com.android.vending
 mobi.lockdown.weather
