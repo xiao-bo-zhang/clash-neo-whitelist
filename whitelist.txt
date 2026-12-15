@@ -74,3 +74,4 @@ com.zhongan.ibank
 com.scb.poc.bmw
 com.google.android.apps.bard
 com.google.android.webview
+me.timschneeberger.shizustore
